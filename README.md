@@ -53,3 +53,19 @@ The dataset contains **transaction records** from a Diwali sales event, includin
 Run the following command to install required libraries:  
 ```bash
 pip install pandas numpy matplotlib seaborn
+```
+
+### 2️⃣ Open the notebook
+```bash
+git clone https://github.com/sahilmishra108/Diwali-Sales-Analysis-using-Python.git
+cd Diwali-Sales-Analysis-using-Python
+pip install jupyter
+jupyter notebook "Diwali Sales Analysis using Python.ipynb"
+```
+
+Run all cells; the dataset (`Diwali Sales Data.csv`) is included.
+
+---
+
+## 📄 License
+[MIT](LICENSE)
